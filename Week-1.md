@@ -8,7 +8,7 @@
 ###### Class Work:
 * [rebecca](https://alpha.editor.p5js.org/rebeccaleopold/sketches/r1tGa2ABM)
 * [Burcin]
-* [Karla] (http://www.google.com)
+* [Karla](http://www.google.com)
 * [Despoina]
 * [Sha]
 * [Ann]
