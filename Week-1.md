@@ -5,3 +5,13 @@
 * Watch John Berger - [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk)
 * Read John Berger - [Understanding a Photograph](http://oldobjectsnewideas.com/_bergerUnderstandingPhotograph.pdf)
 
+###### Class Work:
+* [rebecca](https://alpha.editor.p5js.org/rebeccaleopold/sketches/r1tGa2ABM)
+* [Burcin]
+* [Karla]
+* [Despoina]
+* [Sha]
+* [Ann]
+* [James]
+* [Gavin]
+
