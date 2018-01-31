@@ -6,7 +6,7 @@
 * Read John Berger - [Understanding a Photograph](http://oldobjectsnewideas.com/_bergerUnderstandingPhotograph.pdf)
 
 ###### Class Work:
-* [rebecca] https://alpha.editor.p5js.org/rebeccaleopold/sketches/r1tGa2ABM
+* rebecca - [my great sketch!](https://alpha.editor.p5js.org/rebeccaleopold/sketches/r1tGa2ABM) - [my inspiration](http://www.google.com)
 * [Burcin] (https://github.com/tiredpickles/programming4artists)
 * [Karla](http://www.google.com)
 * [Despoina]
