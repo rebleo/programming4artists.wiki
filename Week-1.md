@@ -7,7 +7,7 @@
 
 ###### Class Work:
 * rebecca - [my great sketch!](https://alpha.editor.p5js.org/rebeccaleopold/sketches/r1tGa2ABM) - [my inspiration](http://www.google.com)
-* [Burcin] (https://github.com/tiredpickles/programming4artists)
+* [Burcin](https://github.com/tiredpickles/programming4artists)
 * [Karla](http://www.google.com)
 * [Despoina]
 * [Sha]
