@@ -12,6 +12,6 @@
 * [Despoina]
 * [Sha]
 * [Ann]
-* [Brick] (https://alpha.editor.p5js.org/bwackv/sketches/SyBNfhJUz)
+* [Brick](https://alpha.editor.p5js.org/bwackv/sketches/SyBNfhJUz)
 * [Gavin]
 
