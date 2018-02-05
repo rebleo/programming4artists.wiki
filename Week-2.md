@@ -1,8 +1,8 @@
 * Coding Rainbow Video Tutorials
- ** [Workflow](https://www.youtube.com/watch?v=HZ4D3wDRaec&index=2&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+ ** [p5.js + Browser Local Server Workflow](https://www.youtube.com/watch?v=HZ4D3wDRaec&index=2&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 #### Assignment:
-	* Read Vannevar Bush - As We May Think
-	* Read Tim Berners-Lee - Long Live the Web
-* Read Hito Steyerl - In Defense of the Poor Image
-	* Take last week’s code, and copy it to your local machine. Using the text editor, 			command line, browser workflow - make part of the image move over time.
+* Read Vannevar Bush - [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/)
+* Read Tim Berners-Lee - [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf)
+* Read Hito Steyerl - [In Defense of the Poor Image](http://www.e-flux.com/journal/10/61362/in-defense-of-the-poor-image/)
+* Take last week’s code, and copy it to your local machine. Using the text editor, command line, browser workflow - make part of the image move over time.
 
