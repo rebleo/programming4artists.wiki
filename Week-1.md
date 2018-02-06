@@ -1,7 +1,7 @@
 ###### Assignment:
 * Find a geometric work from an artist you admire. Recreate the image using the [p5.js web editor](https://alpha.editor.p5js.org/). Post a link to the class [wiki](https://github.com/rebleo/programming4artists/wiki).
   * [createCanvas()](https://p5js.org/reference/#/p5/createCanvas), [background()](https://p5js.org/reference/#/p5/background),
-  * [ellipse()](https://p5js.org/reference/#/p5/ellipse), [rect()](https://p5js.org/reference/#/p5/rect), [triangle()](https://p5js.org/reference/#/p5/triangle)
+  * [ellipse()](https://p5js.org/reference/#/p5/ellipse), [rect()](https://p5js.org/reference/#/p5/rect), [triangle()](https://p5js.org/reference/#/p5/triangle), [line()](https://p5js.org/reference/#/p5/line)
   * Coding Rainbow: [Intro to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [fill()](https://p5js.org/reference/#/p5/fill), [stroke()](https://p5js.org/reference/#/p5/stroke)
   * [Mark Down Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
