@@ -10,4 +10,4 @@
 * Read Clement Greenberg - [Modernist Painting](https://voices.uchicago.edu/wittgenstein/files/2007/10/Greenbergmodpaint.pdf)
 * Read Tim Berners-Lee - [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf)
 * Take last week’s code, and copy it to your local machine. Using the text editor, command line, browser workflow - make part of the image move over time.
-
+* Write a blog post noting anything that jumped out at you from the readings and how it pertains to your creative practice or artwork itself. 
