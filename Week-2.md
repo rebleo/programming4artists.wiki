@@ -6,8 +6,9 @@
   * Coding Rainbow Tutorial: [Variables 1](https://www.youtube.com/watch?v=RnS0YNuLfQQ&index=6&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) + [Variables 2](https://www.youtube.com/watch?v=Bn_B3T_Vbxs&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=7)
 
 ###### Assignment:
-* Read Vannevar Bush - [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/)
-* Read Clement Greenberg - [Modernist Painting](https://voices.uchicago.edu/wittgenstein/files/2007/10/Greenbergmodpaint.pdf)
-* Read Tim Berners-Lee - [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf)
+* Read: 
+  * Vannevar Bush - [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/)
+  * Read Clement Greenberg - [Modernist Painting](https://voices.uchicago.edu/wittgenstein/files/2007/10/Greenbergmodpaint.pdf)
+  * Read Tim Berners-Lee - [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf)
 * Take last week’s code, and copy it to your local machine. Using the text editor, command line, browser workflow - make part of the image move over time.
 * Write a blog post noting anything that jumped out at you from the readings and how it pertains to your creative practice or artwork itself. 
