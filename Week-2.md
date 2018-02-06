@@ -1,5 +1,5 @@
 #### Resources:
-* [p5.js Manager, Text Editor Workflow, Unix (MacOS Command Line) Basics + JavaScript Console](https://www.youtube.com/watch?v=HZ4D3wDRaec&index=2&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+*Coding Rainbow Tutorial: [p5.js Manager, Text Editor Workflow, Unix (MacOS Command Line) Basics + JavaScript Console](https://www.youtube.com/watch?v=HZ4D3wDRaec&index=2&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 * [Coding Rainbow on Variables](https://www.youtube.com/watch?v=RnS0YNuLfQQ&index=6&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
 #### Assignment:
