@@ -1,4 +1,7 @@
 ###### p5.js Functions:
+ * [createCanvas()](https://p5js.org/reference/#/p5/createCanvas), [background()](https://p5js.org/reference/#/p5/background),
+  * [ellipse()](https://p5js.org/reference/#/p5/ellipse), [rect()](https://p5js.org/reference/#/p5/rect), [triangle()](https://p5js.org/reference/#/p5/triangle), [line()](https://p5js.org/reference/#/p5/line)
+  * [fill()](https://p5js.org/reference/#/p5/fill), [stroke()](https://p5js.org/reference/#/p5/stroke)
   * [text()](https://p5js.org/reference/#/p5/text)
   * [mousePressed()](https://p5js.org/reference/#/p5.Element/mousePressed)
 ###### Resources:
