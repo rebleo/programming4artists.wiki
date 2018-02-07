@@ -15,7 +15,8 @@
   * Vannevar Bush - [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/)
   * Read Clement Greenberg - [Modernist Painting](https://voices.uchicago.edu/wittgenstein/files/2007/10/Greenbergmodpaint.pdf)
   * Read Tim Berners-Lee - [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf)
-* Take last week’s code, and copy it to your local machine. Using the text editor, command line, browser workflow - make part of the image move over time.
+* Take last week’s code, and copy it to your local machine. Using the text editor, command line, browser workflow - make part of the image move over time. Post the code to your blog.
+* If you do not have access to web server space with w/ [SFTP](https://www.digitalocean.com/community/tutorials/how-to-use-sftp-to-securely-transfer-files-with-a-remote-server) access - set this up by next week. [Dreamhost](https://www.dreamhost.com/promo/edu/) seems to be having an .edu sale - one year for $5 a month.
 
 ###### Works:
 [rebecca]
