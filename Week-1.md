@@ -17,7 +17,7 @@
 * [Karla]
 * [Despoina]
 * [Sha](https://alpha.editor.p5js.org/Kousa/sketches/HJkD3jdUz) - [Reference](http://payload313.cargocollective.com/1/8/275135/8561542/Paper_Giraffe2.jpg)
-* [Ann, Sketch](http://alpha.editor.p5js.org/rossett/sketches/BJQvQ3yIf) - [The Original](Programming4Artists-DIAP-S2018/Iznik-geometrical-design-02-500x500.jpg)
+* [Ann, Sketch](http://alpha.editor.p5js.org/rossett/sketches/BJQvQ3yIf) - [The Original](https://github.com/rossett/Programming4Artists-DIAP-S2018/blob/master/Iznik-geometrical-design-02-500x500.jpg)
 * [Brick](https://alpha.editor.p5js.org/bwackv/sketches/SyBNfhJUz)
 * Gavin - [Geometric sketch](http://alpha.editor.p5js.org/geipanda/sketches/rJAcsydUf) /// [My inspiration: "Painterly Realism of a Football Player" by Kazimir Malevich](https://lakeimagesweb.artic.edu/iiif/2/0e00606e-ba41-f556-51b7-656a593ce8bc/full/!800,800/0/default.jpg)
 
