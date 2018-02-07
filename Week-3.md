@@ -12,6 +12,7 @@
   * [Quad Rollover](http://alpha.editor.p5js.org/projects/Hki1I5ah)
   * [Quad Rollover w/ Brightness](http://alpha.editor.p5js.org/projects/SkPsHcph)
   * [Click + Drag](http://alpha.editor.p5js.org/projects/B13wH5T3)
+  * [Simple Slider](http://alpha.editor.p5js.org/projects/H1LXU9ah)
   * [SLIDER - Complicated Knob](http://alpha.editor.p5js.org/projects/HkfFHcp2)
 
 ###### Assignment:
