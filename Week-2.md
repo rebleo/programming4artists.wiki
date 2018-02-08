@@ -20,4 +20,4 @@
 * If you do not have access to web server space with w/ [SFTP](https://www.digitalocean.com/community/tutorials/how-to-use-sftp-to-securely-transfer-files-with-a-remote-server) access - set this up by next week. [Dreamhost](https://www.dreamhost.com/promo/edu/) seems to be having an .edu sale - one year for $5 a month.
 
 ###### Works:
-[rebecca]
+[rebecca](http://oldobjectsnewideas.com/p4a/week2.zip)
