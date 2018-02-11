@@ -1,6 +1,6 @@
 ###### p5.js Functions:
 * [random()](https://p5js.org/reference/#/p5/random) + [noise()](https://p5js.org/reference/#/p5/noise)
-* [rotate()](https://p5js.org/reference/#/p5/rotate), [map()](https://p5js.org/reference/#/p5/map)
+* [rotate()](https://p5js.org/reference/#/p5/rotate), [map()](https://p5js.org/reference/#/p5/map), [scale()}(https://p5js.org/reference/#/p5/scale)
 * [keyPressed](https://p5js.org/reference/#/p5/keyPressed)
 
 
