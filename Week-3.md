@@ -1,3 +1,10 @@
+###### p5.js Functions:
+* [random()](https://p5js.org/reference/#/p5/random)
+* [noise()](https://p5js.org/reference/#/p5/noise)
+* [rotate()](https://p5js.org/reference/#/p5/rotate)
+* [map()](https://p5js.org/reference/#/p5/map)
+
+
 ###### Resources:
 * Coding Rainbow Tutorials: 
   * [Intro 2 Conditional Statements](https://www.youtube.com/watch?v=1Osb_iGDdjk&index=11&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
