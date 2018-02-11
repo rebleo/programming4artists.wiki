@@ -16,4 +16,4 @@
   * [SLIDER - Complicated Knob](http://alpha.editor.p5js.org/projects/HkfFHcp2)
 
 ###### Assignment:
-* Read Lev Manovich - Software Takes Command Chapter 1 - [Alan Kay’s Universal Media Machine](http://oldobjectsnewideas.com/p4a/SoftwareTakesCommand_1.pdf)
+* Read Taeyoon Choi's [Poetic Computation: Reader Chapters 1 + 2](http://poeticcomputation.info/)
