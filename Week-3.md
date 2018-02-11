@@ -11,7 +11,8 @@
   * [Bouncing Ball](https://www.youtube.com/watch?v=LO3Awjn_gyU&index=12&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), 
   * [Else and Else If, AND + OR](https://www.youtube.com/watch?v=r2S7j54I68c&index=13&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Boolean Variables](https://www.youtube.com/watch?v=Rk-_syQluvc&index=14&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-* [W3 Schools IF, ELSE,  ELSE IF](https://www.w3schools.com/js/js_if_else.asp)
+* [MDN IF Statements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
+* [W3 Schools If Statements](https://www.w3schools.com/js/js_if_else.asp)
 * [JavaScript KeyStroke Converter](http://keycode.info/)
 
 * Interaction Examples:
