@@ -10,6 +10,7 @@
   * [Bouncing Ball](https://www.youtube.com/watch?v=LO3Awjn_gyU&index=12&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), 
   * [Else and Else If, AND + OR](https://www.youtube.com/watch?v=r2S7j54I68c&index=13&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Boolean Variables](https://www.youtube.com/watch?v=Rk-_syQluvc&index=14&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [JavaScript KeyStroke Converter](http://keycode.info/)
 
 * Interaction Examples:
   * [Rollover](http://alpha.editor.p5js.org/projects/rkLfL56h)
