@@ -12,10 +12,14 @@
   * [Bouncing Ball](https://www.youtube.com/watch?v=LO3Awjn_gyU&index=12&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), 
   * [Else and Else If, AND + OR](https://www.youtube.com/watch?v=r2S7j54I68c&index=13&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Boolean Variables](https://www.youtube.com/watch?v=Rk-_syQluvc&index=14&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [Allison Parish](http://www.decontextualize.com/) (amazing) Notes:
+  * [Animating w/ p5.js](https://creative-coding.decontextualize.com/changes-over-time/)
 * Conditional Statements:
   * [MDN IF Statements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else) + [MDN Equality operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators)
   * [W3 Schools If Statements](https://www.w3schools.com/js/js_if_else.asp) + [Comparison + Logical Operators](https://www.w3schools.com/js/js_comparisons.asp)
 * [JavaScript KeyStroke Converter](http://keycode.info/)
+
+
 
 * Interaction Examples:
   * [Rollover](http://alpha.editor.p5js.org/projects/rkLfL56h)
