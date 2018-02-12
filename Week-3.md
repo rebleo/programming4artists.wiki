@@ -13,8 +13,7 @@
   * [Boolean Variables](https://www.youtube.com/watch?v=Rk-_syQluvc&index=14&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 * Conditional Statements:
   * [MDN IF Statements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else) + [MDN Equality operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators)
-  * [W3 Schools If Statements](https://www.w3schools.com/js/js_if_else.asp)
-* [JavaScript Logical Operators](https://www.w3schools.com/js/js_comparisons.asp)
+  * [W3 Schools If Statements](https://www.w3schools.com/js/js_if_else.asp) + [Comparison + Logical Operators](https://www.w3schools.com/js/js_comparisons.asp)
 * [JavaScript KeyStroke Converter](http://keycode.info/)
 
 * Interaction Examples:
