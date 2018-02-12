@@ -2,6 +2,7 @@
 * [random()](https://p5js.org/reference/#/p5/random) + [noise()](https://p5js.org/reference/#/p5/noise)
 * [rotate()](https://p5js.org/reference/#/p5/rotate), [map()](https://p5js.org/reference/#/p5/map), [scale()](https://p5js.org/reference/#/p5/scale), [translate()](https://p5js.org/reference/#/p5/translate)
 * [keyPressed()](https://p5js.org/reference/#/p5/keyPressed), [keyReleased()](https://p5js.org/reference/#/p5/keyReleased), [mousePressed()](https://p5js.org/reference/#/p5/mousePressed), [mouseReleased()](https://p5js.org/reference/#/p5/mouseReleased), [mouseMoved()](https://p5js.org/reference/#/p5/mouseMoved)
+* [frameCount](https://p5js.org/reference/#/p5/frameCount), [frameRate()](https://p5js.org/reference/#/p5/frameRate)
 
 
 ###### Resources:
