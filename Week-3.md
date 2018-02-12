@@ -33,3 +33,12 @@
 
 ###### Assignment:
 * Read Taeyoon Choi's [Poetic Computation: Reader Chapters 1 + 2](http://poeticcomputation.info/)
+
+###### Works:
+* [rebecca](http://oldobjectsnewideas.com/p4a/week2.zip)
+* Burcin
+* Sha
+* Ann
+* Brick
+* Gavin
+* Eleni
