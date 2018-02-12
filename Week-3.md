@@ -4,7 +4,6 @@
 * [keyPressed()](https://p5js.org/reference/#/p5/keyPressed), [keyReleased()](https://p5js.org/reference/#/p5/keyReleased), [mousePressed()](https://p5js.org/reference/#/p5/mousePressed), [mouseReleased()](https://p5js.org/reference/#/p5/mouseReleased), [mouseMoved()](https://p5js.org/reference/#/p5/mouseMoved)
 * [frameCount](https://p5js.org/reference/#/p5/frameCount), [frameRate()](https://p5js.org/reference/#/p5/frameRate)
 
-
 ###### Resources:
 * Coding Rainbow Tutorials: 
   * [Transformations pt. 1 - Translate, Rotate, Push/Pop](https://www.youtube.com/watch?v=o9sgjuh-CBM&feature=youtu.be)
@@ -12,7 +11,7 @@
   * [Bouncing Ball](https://www.youtube.com/watch?v=LO3Awjn_gyU&index=12&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), 
   * [Else and Else If, AND + OR](https://www.youtube.com/watch?v=r2S7j54I68c&index=13&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Boolean Variables](https://www.youtube.com/watch?v=Rk-_syQluvc&index=14&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-* [Allison Parish](http://www.decontextualize.com/) (amazing) Notes:
+* [Allison Parish](http://www.decontextualize.com/) Notes:
   * [Animating w/ p5.js](https://creative-coding.decontextualize.com/changes-over-time/)
 * Conditional Statements:
   * [MDN IF Statements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else) + [MDN Equality operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators)
