@@ -30,7 +30,7 @@
   * [SLIDER - Complicated Knob](http://alpha.editor.p5js.org/projects/HkfFHcp2)
 
 ###### Assignment:
-* Take last week's sketch and make it interactive. Post your code on your blog (server) with a file path.  
+* Take last week's sketch and make it interactive.  
 * Read Taeyoon Choi's [Poetic Computation: Reader Chapters 1 + 2](http://poeticcomputation.info/)
 
 ###### Works:
