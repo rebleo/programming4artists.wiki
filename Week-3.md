@@ -34,7 +34,7 @@
 * Read Taeyoon Choi's [Poetic Computation: Reader Chapters 1 + 2](http://poeticcomputation.info/)
 
 ###### Works:
-* rebecca [my great software](https://ia802708.us.archive.org/13/items/thebibleoldandne00010gut/kjv10.txt)
+* rebecca -- [my great software](https://ia802708.us.archive.org/13/items/thebibleoldandne00010gut/kjv10.txt)
 * Burcin
 * Sha
 * Ann
