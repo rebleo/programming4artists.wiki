@@ -36,7 +36,7 @@
 * Read Taeyoon Choi's [Poetic Computation: Reader Chapters 1 + 2](http://poeticcomputation.info/)
 
 ###### Works:
-* rebecca -- [week 3 code](https://github.com/rebleo/programming4artists/tree/master/week3)
+* rebecca -- [week 3 code](https://github.com/rebleo/programming4artists/tree/master/week3) + [week3 notes](http://oldobjectsnewideas.com/p4a/week3.pdf)
 * Burcin
 * Sha
 * Ann
