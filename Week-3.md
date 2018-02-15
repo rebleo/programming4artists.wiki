@@ -18,6 +18,8 @@
   * [MDN IF Statements](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else) + [MDN Equality operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators)
   * [W3 Schools If Statements](https://www.w3schools.com/js/js_if_else.asp) + [Comparison + Logical Operators](https://www.w3schools.com/js/js_comparisons.asp)
 * [JavaScript KeyStroke Converter](http://keycode.info/)
+* [Basic Unix Commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html)
+* [Running a Python Server](http://oldobjectsnewideas.com/p4a/pythonServer.png)
 
 * Interaction Examples:
   * [Rollover](http://alpha.editor.p5js.org/projects/rkLfL56h)
