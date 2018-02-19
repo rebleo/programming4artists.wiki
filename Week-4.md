@@ -2,7 +2,9 @@
 * Coding Rainbow:
   * [While + For Loops](https://www.youtube.com/watch?v=cnRD9o6odjk&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=14)
   * [Nested Loops](https://www.youtube.com/watch?v=1c1_TMdf8b8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=15)
-  * [Function Basics - Modularity](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=16)
+  * [Video 5.1: Function Basics - Modularity](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=16)
+  * [Video 5.2: Function Reusability](https://www.youtube.com/watch?v=zkc417YapfE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=17)
+  * [Video 5.3: Types - Functions + Returns](https://www.youtube.com/watch?v=qRnUBiTJ66Y&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=18)
 * Allison Parish Notes:
   * [Interaction](https://creative-coding.decontextualize.com/interaction/)
   * [Expressions, Variables + Loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
@@ -14,6 +16,8 @@
 ###### Example Code:
   * [Modularity - Bouncing Ball](http://alpha.editor.p5js.org/projects/H1Oq4qta)
   * Arguments + Parameters - [dice game - no functions](http://alpha.editor.p5js.org/projects/ryx70m5tT) + [dice game - w/ functions](http://alpha.editor.p5js.org/projects/ryx70m5tT)
+  * [Reusability](http://alpha.editor.p5js.org/projects/rylf4S5K6)
+  
 
 ###### Assignment:
-* Read Lev Manovich - Software Takes Command Chapter 1 - [Alan Kay’s Universal Media Machine](http://oldobjectsnewideas.com/p4a/SoftwareTakesCommand_1.pdf)
+* Optional Reading: Lev Manovich - Software Takes Command Chapter 1 - [Alan Kay’s Universal Media Machine](http://oldobjectsnewideas.com/p4a/SoftwareTakesCommand_1.pdf)
