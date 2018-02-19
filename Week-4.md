@@ -20,4 +20,5 @@
   
 
 ###### Assignment:
+* Using at least 1 FOR LOOP - 
 * Optional Reading: Lev Manovich - Software Takes Command Chapter 1 - [Alan Kay’s Universal Media Machine](http://oldobjectsnewideas.com/p4a/SoftwareTakesCommand_1.pdf)
