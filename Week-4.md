@@ -14,9 +14,10 @@
   * [Function Notes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
   * [Loops + Iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
 ###### Example Code:
-  * [Modularity - Bouncing Ball](http://alpha.editor.p5js.org/projects/H1Oq4qta)
+  *  Modularity - [bouncing ball w/ functions](http://alpha.editor.p5js.org/projects/H1Oq4qta)
   * Arguments + Parameters - [dice game - no functions](http://alpha.editor.p5js.org/projects/ryx70m5tT) + [dice game - w/ functions](http://alpha.editor.p5js.org/projects/ryx70m5tT)
-  * [Reusability](http://alpha.editor.p5js.org/projects/rylf4S5K6)
+  * Reusability - [elaborate robots](http://alpha.editor.p5js.org/projects/rylf4S5K6)
+  * Examples from [Getting Started](https://www.amazon.com/Getting-Started-p5-js-Interactive-JavaScript/dp/1457186772) - [code](https://github.com/lmccart/gswp5.js-code/tree/master/09_Functions)
   
 
 ###### Assignment:
