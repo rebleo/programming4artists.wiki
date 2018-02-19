@@ -40,6 +40,6 @@
 * Burcin
 * Sha
 * Ann
-* Brick
+* Brick (https://github.com/bwackv/newmanInteractive)
 * Gavin
 * Eleni
