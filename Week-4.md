@@ -20,5 +20,5 @@
   
 
 ###### Assignment:
-* Using at least 1 FOR LOOP - 
+* Make a generative sketch that is different every time the program runs. Use at least one for loop.
 * Optional Reading: Lev Manovich - Software Takes Command Chapter 1 - [Alan Kay’s Universal Media Machine](http://oldobjectsnewideas.com/p4a/SoftwareTakesCommand_1.pdf)
