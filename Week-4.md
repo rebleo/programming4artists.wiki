@@ -2,6 +2,7 @@
 * Coding Rainbow:
   * [While + For Loops](https://www.youtube.com/watch?v=cnRD9o6odjk&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=14)
   * [Nested Loops](https://www.youtube.com/watch?v=1c1_TMdf8b8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=15)
+  * [Function Basics](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=16)
 * Allison Parish Notes:
   * [Transformations + Functions](https://creative-coding.decontextualize.com/transformations-and-functions/)
   * [Making Yr Own Functions](https://creative-coding.decontextualize.com/functions-continued/)
