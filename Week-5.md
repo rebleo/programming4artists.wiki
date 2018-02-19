@@ -2,7 +2,7 @@
 * Allison Parish Notes:
   * [Arrays + Objects](https://creative-coding.decontextualize.com/arrays-and-objects/) 
 * Coding Rainbow:
-###### Arrays -
+  *
   * [Video 7.1: What is an array](https://www.youtube.com/watch?v=VIQoUghHSxU)
   * [Video 7.2: Arrays + Loops](https://www.youtube.com/watch?v=RXWO3mFuW-I)
   * [Video 7.3: Arrays of Objects](https://www.youtube.com/watch?v=fBqaA7zRO58)
