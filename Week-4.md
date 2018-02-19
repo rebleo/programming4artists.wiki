@@ -14,7 +14,7 @@
   * [Function Notes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
   * [Loops + Iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
 ###### Example Code:
-* [Getting Started w/ p5.js](https://www.amazon.com/Getting-Started-p5-js-Interactive-JavaScript/dp/1457186772) [Example Code](https://github.com/lmccart/gswp5.js-code)
+* [Getting Started w/ p5.js](https://www.amazon.com/Getting-Started-p5-js-Interactive-JavaScript/dp/1457186772) -- [Example Code](https://github.com/lmccart/gswp5.js-code)
 * Functions:
   *  Modularity - [bouncing ball w/ functions](http://alpha.editor.p5js.org/projects/H1Oq4qta)
   * Arguments + Parameters - [dice game - no functions](http://alpha.editor.p5js.org/projects/ryx70m5tT) + [dice game - w/ functions](http://alpha.editor.p5js.org/projects/ryx70m5tT)
