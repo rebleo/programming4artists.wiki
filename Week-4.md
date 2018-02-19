@@ -12,8 +12,8 @@
   * [Function Notes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
   * [Loops + Iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
 * Examples:
-  * [Modular - Bouncing Ball](http://alpha.editor.p5js.org/projects/H1Oq4qta)
-  * 
+  * [Modularity - Bouncing Ball](http://alpha.editor.p5js.org/projects/H1Oq4qta)
+  * Arguments + Parameters - [dice game - no functions](http://alpha.editor.p5js.org/projects/ryx70m5tT) + [dice game - w/ functions](http://alpha.editor.p5js.org/projects/ryx70m5tT)
 
 ###### Assignment:
 * Read Lev Manovich - Software Takes Command Chapter 1 - [Alan Kay’s Universal Media Machine](http://oldobjectsnewideas.com/p4a/SoftwareTakesCommand_1.pdf)
