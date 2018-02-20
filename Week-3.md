@@ -41,5 +41,5 @@
 * Sha
 * Ann
 * Brick (https://github.com/bwackv/newmanInteractive)
-* Gavin
+* Gavin (https://github.com/geipanda/interactiveMalevich)
 * Eleni
