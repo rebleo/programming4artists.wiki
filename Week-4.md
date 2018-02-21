@@ -24,4 +24,5 @@
 
 ###### Assignment:
 * Make a generative sketch that is different every time the program runs. Use at least one for loop. Try writing + calling your own function.
+* Create a 10 - 15 minute (in)formal presentation on your art work. This can take any form you want.
 * Optional Reading: Lev Manovich - Software Takes Command Chapter 1 - [Alan Kay’s Universal Media Machine](http://oldobjectsnewideas.com/p4a/SoftwareTakesCommand_1.pdf)
