@@ -39,7 +39,7 @@
 * rebecca -- [week 3 code](https://github.com/rebleo/programming4artists/tree/master/week3) + [week3 notes](http://oldobjectsnewideas.com/p4a/week3.pdf)
 * Burcin
 * Sha
-* Ann (https://github.com/rossett/Programming4Artists-DIAP-S2018/blob/master/Week%2003%20Code)
+* Ann (https://github.com/rossett/Programming4Artists-DIAP-S2018/Week 03 Code)
 * Brick (https://github.com/bwackv/newmanInteractive)
 * Gavin (https://github.com/geipanda/interactiveMalevich)
 * Eleni
