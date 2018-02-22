@@ -26,3 +26,12 @@
 * Make a generative sketch that is different every time the program runs. Use at least one for loop. Try writing + calling your own function.
 * Create a 10 - 15 minute (in)formal presentation on your art work. This can take any form you want.
 * Optional Reading: Lev Manovich - Software Takes Command Chapter 1 - [Alan Kay’s Universal Media Machine](http://oldobjectsnewideas.com/p4a/SoftwareTakesCommand_1.pdf)
+
+###### Works:
+* rebecca -- [week 4 code](https://github.com/rebleo/programming4artists/tree/master/week4)
+* Burcin
+* Sha
+* Ann (https://github.com/rossett/Programming4Artists-DIAP-S2018/blob/master/Week03_Code)
+* Brick (https://github.com/bwackv/newmanInteractive)
+* Gavin (https://github.com/geipanda/interactiveMalevich)
+* Eleni
