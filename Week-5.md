@@ -22,6 +22,11 @@
   * [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
   * [.push()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
   * [.splice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+* p5.js Image Functions:
+  * [preload()](https://p5js.org/reference/#/p5/preload)
+  * [loadImage()](https://p5js.org/reference/#/p5/loadImage)
+  * [image()](https://p5js.org/reference/#/p5/image)
+  * [saveCanvas()](https://p5js.org/reference/#/p5/saveCanvas)
 ###### Works:
 * Burcin
 * Sha
