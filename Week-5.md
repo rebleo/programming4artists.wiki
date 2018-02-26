@@ -28,6 +28,8 @@
   * [loadImage()](https://p5js.org/reference/#/p5/loadImage)
   * [image()](https://p5js.org/reference/#/p5/image)
   * [saveCanvas()](https://p5js.org/reference/#/p5/saveCanvas)
+###### Assignment:
+
 ###### Works:
 * Burcin
 * Sha
