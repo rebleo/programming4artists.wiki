@@ -13,12 +13,11 @@
   * [Video 7.5: Removing Objects from Arrays](https://www.youtube.com/watch?v=tA_ZgruFF9k)
   * [Video 7.6: Object Intersection 1](https://www.youtube.com/watch?v=uAfw-ko3kB8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=28)
   * [Video 7.8: Loading Images as Objects](https://www.youtube.com/watch?v=FVYGyaxG4To&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=30)
-
-  * Sample Code:
-    * [Snake Following the Mouse](http://alpha.editor.p5js.org/projects/Sy1ECGcA)
-    * [Interactive Stripes](http://alpha.editor.p5js.org/icm/sketches/B1ja76khW)
-    * [Array of Buttons](http://alpha.editor.p5js.org/icm/sketches/BkaTNak3Z)
-    * [Mouse Pressed - Adding New Images](http://alpha.editor.p5js.org/icm/sketches/SJzKEak3W)
+* Sample Code:
+  * [Snake Following the Mouse](http://alpha.editor.p5js.org/projects/Sy1ECGcA)
+  * [Interactive Stripes](http://alpha.editor.p5js.org/icm/sketches/B1ja76khW)
+  * [Array of Buttons](http://alpha.editor.p5js.org/icm/sketches/BkaTNak3Z)
+  * [Mouse Pressed - Adding New Images](http://alpha.editor.p5js.org/icm/sketches/SJzKEak3W)
 * MDN:
   * [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
   * [.push()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
