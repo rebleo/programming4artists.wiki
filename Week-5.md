@@ -14,6 +14,7 @@
   * [Video 7.6: Object Intersection 1](https://www.youtube.com/watch?v=uAfw-ko3kB8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=28)
   * [Video 7.8: Loading Images as Objects](https://www.youtube.com/watch?v=FVYGyaxG4To&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=30)
 * Sample Code:
+  * [Code from CR Videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
   * [Snake Following the Mouse](http://alpha.editor.p5js.org/projects/Sy1ECGcA)
   * [Interactive Stripes](http://alpha.editor.p5js.org/icm/sketches/B1ja76khW)
   * [Array of Buttons](http://alpha.editor.p5js.org/icm/sketches/BkaTNak3Z)
