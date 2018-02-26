@@ -1,6 +1,7 @@
 ###### Resources:
 * Allison Parish Notes:
   * [Arrays + Objects](https://creative-coding.decontextualize.com/arrays-and-objects/) 
+  * [Images + p5.js](https://creative-coding.decontextualize.com/media/)
 * Coding Rainbow on Objects:
   * [Object Oriented Programming](https://shiffman.github.io/Learning-p5.js/ch08.html)
   * [Video 6.2: Classes in JavaScript w/ ES6](https://www.youtube.com/watch?v=T-HGdc8L-7w)
