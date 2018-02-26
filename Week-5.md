@@ -11,3 +11,11 @@
   * [Video 7.1: Removing Objects from Arrays](https://www.youtube.com/watch?v=tA_ZgruFF9k)
 * MDN:
   * [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+
+###### Works:
+* Burcin
+* Sha
+* Ann
+* Brick 
+* Gavin 
+* Eleni
