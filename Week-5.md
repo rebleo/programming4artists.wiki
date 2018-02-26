@@ -2,6 +2,7 @@
 * Allison Parish Notes:
   * [Arrays + Objects](https://creative-coding.decontextualize.com/arrays-and-objects/) 
 * Coding Rainbow:
+  * [Object Oriented Programming](https://shiffman.github.io/Learning-p5.js/ch08.html)
   * [Video 6.2: Classes in JavaScript w/ ES6](https://www.youtube.com/watch?v=T-HGdc8L-7w)
   * [Video 6.3: Constructor Arguments w/ ES6](https://www.youtube.com/watch?v=rHiSsgFRgx4)
   * [Video 7.1: What is an array](https://www.youtube.com/watch?v=VIQoUghHSxU)
@@ -11,7 +12,8 @@
   * [Video 7.1: Removing Objects from Arrays](https://www.youtube.com/watch?v=tA_ZgruFF9k)
 * MDN:
   * [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-
+  * [.push()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+  * [.splice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 ###### Works:
 * Burcin
 * Sha
