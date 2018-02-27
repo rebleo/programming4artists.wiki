@@ -15,3 +15,6 @@
 * Allison Parrish Notes:
   * [Objects w/ Methods](https://creative-coding.decontextualize.com/objects-with-methods/)
   * [Classes + Objects](https://creative-coding.decontextualize.com/object-factories/)
+
+###### Assignments:
+* Next week we are going to go over working with an API. If you are really interested in using data for your projects, instead of looking into the DOM, I suggest you go to [week 7](https://github.com/rebleo/programming4artists/wiki/Week-7) and start going through the resources in advance of next class. 
