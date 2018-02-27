@@ -4,8 +4,9 @@
   * [createButton()](https://p5js.org/reference/#/p5/createButton)
   * [createSlider()](https://p5js.org/reference/#/p5/createSlider)
   * [p5.js Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+  * [p5.js' Intro to HTML + CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS#css)
 * [what is DOM ?](https://en.wikipedia.org/wiki/Document_Object_Model)
-* [p5.js' Intro to HTML + CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS#css)
+
 
 * [Coding Rainbow intro 2 HTML + CSS Videos 8.1 - 8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) 
 
