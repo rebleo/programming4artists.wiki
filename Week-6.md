@@ -3,7 +3,7 @@
   * [createP()](https://p5js.org/reference/#/p5/createP)
   * [createButton()](https://p5js.org/reference/#/p5/createButton)
   * [createSlider()](https://p5js.org/reference/#/p5/createSlider)
-  * [createVideo()](https://p5js.org/reference/#/p5/createVideo)
+  * [createCapture()](https://p5js.org/reference/#/p5/createCapture)
   * [p5.js Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
   * [p5.js' Intro to HTML + CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS#css)
 * [what is DOM ?](https://en.wikipedia.org/wiki/Document_Object_Model)
