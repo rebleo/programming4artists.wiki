@@ -10,7 +10,7 @@
   * These are getting ahead a bit, but if yr interested in using data... 
     * [Video 10.1: Intro to Data + APIs](https://www.youtube.com/watch?v=rJaXOFfwGVw&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
     * [Video 10.2: What is JSON (*Bonus: why use preLoad()!)](https://www.youtube.com/watch?v=_NFkzw6oFtQ&index=2&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) 
-   * [Video 10.3: What is JSON pt. 2](https://www.youtube.com/watch?v=118sDpLOClw&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r&index=3)
+    * [Video 10.3: What is JSON pt. 2](https://www.youtube.com/watch?v=118sDpLOClw&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r&index=3)
 * Coding Rainbow on Arrays:
   * [Video 7.1: What is an array](https://www.youtube.com/watch?v=VIQoUghHSxU)
   * [Video 7.2: Arrays + Loops](https://www.youtube.com/watch?v=RXWO3mFuW-I)
