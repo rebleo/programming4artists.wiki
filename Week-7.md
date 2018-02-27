@@ -1,4 +1,6 @@
-Data Day
+###### Resources
+* Coding Rainbow:
+  * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
 Code:
   * ["antonyms.json](http://alpha.editor.p5js.org/allison.parrish/sketches/S1jMGy1SM)
 
