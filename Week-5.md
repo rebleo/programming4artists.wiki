@@ -7,6 +7,7 @@
   * [Object Oriented Programming](https://shiffman.github.io/Learning-p5.js/ch08.html)
   * [Video 6.2: Classes in JavaScript w/ ES6](https://www.youtube.com/watch?v=T-HGdc8L-7w)
   * [Video 6.3: Constructor Arguments w/ ES6](https://www.youtube.com/watch?v=rHiSsgFRgx4)
+  * [Video 10.1: Intro to Data + APIs](https://www.youtube.com/watch?v=rJaXOFfwGVw&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
 * Coding Rainbow on Arrays:
   * [Video 7.1: What is an array](https://www.youtube.com/watch?v=VIQoUghHSxU)
   * [Video 7.2: Arrays + Loops](https://www.youtube.com/watch?v=RXWO3mFuW-I)
