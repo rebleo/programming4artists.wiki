@@ -6,7 +6,7 @@
   *
 * Coding Rainbow:
   * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
-  * Example Projects:
+  * Example Code:
      * Wordnik: [Get Random Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/03_wordnik_randomwords/), [Word Metadata](https://shiffman.github.io/A2Z-F17/week3-apis-data/04_wordnik_word_info/), [Related Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/05_wordnik_related/#)
 
 Code:
