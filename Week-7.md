@@ -1,7 +1,8 @@
 ###### Resources
 * Coding Rainbow:
   * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
-* Example APIs:
+* Example APIs + All the Data:
+  * [Corpora Project - Darius Kazemi](https://github.com/dariusk/corpora)
   * [Wordnik](http://www.wordnik.com/signup)
   * [NYTimes](https://developer.nytimes.com/)
   *
@@ -9,4 +10,5 @@ Code:
   * ["antonyms.json](http://alpha.editor.p5js.org/allison.parrish/sketches/S1jMGy1SM)
 
 * [Loading External files w/ p5:](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+* [JSON Formatter](https://jsonformatter.curiousconcept.com/)
 * [xtra Info on APIs](http://shiffman.net/a2z/data-apis/)
