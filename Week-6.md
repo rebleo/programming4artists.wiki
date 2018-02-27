@@ -6,8 +6,7 @@
   * [createCapture()](https://p5js.org/reference/#/p5/createCapture)
   * [p5.js Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
   * [p5.js' Intro to HTML + CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS#css)
-* Coding Rainbow:
-  * [Intro 2 HTML + CSS  Videos 8.1 - 8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* Coding Rainbow: [Intro 2 HTML + CSS  Videos 8.1 - 8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
 * [what is DOM ?](https://en.wikipedia.org/wiki/Document_Object_Model)
 * [MDN on Callbacks](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function);
 * [w3schools: for all yr WebDev needs](https://www.w3schools.com/)
