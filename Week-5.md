@@ -38,7 +38,7 @@
   * [image()](https://p5js.org/reference/#/p5/image)
   * [saveCanvas()](https://p5js.org/reference/#/p5/saveCanvas)
 ###### Assignment:
-
+* Create an interactive sketch that keeps track of user action over the course of the sketch's execution. The sketch should allow the user to use clicks, keypresses, etc. to add new elements to the scene (and potentially remove them later). Try loading images or use language to expand the meaning of your program beyond abstract graphics. 
 ###### Works:
 * Burcin
 * Sha
