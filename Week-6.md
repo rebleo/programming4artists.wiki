@@ -3,7 +3,6 @@
   * [createP()](https://p5js.org/reference/#/p5/createP)
   * [createButton()](https://p5js.org/reference/#/p5/createButton)
   * [createSlider()](https://p5js.org/reference/#/p5/createSlider)
-  * [createCapture()](https://p5js.org/reference/#/p5/createCapture)
   * [p5.js Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
   * [p5.js' Intro to HTML + CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS#css)
 * Coding Rainbow: [Intro 2 HTML + CSS  Videos 8.1 - 8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
