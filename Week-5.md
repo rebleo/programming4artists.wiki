@@ -2,6 +2,7 @@
 * Allison Parish Notes:
   * [Arrays + Objects](https://creative-coding.decontextualize.com/arrays-and-objects/) 
   * [Objects w/ Methods](https://creative-coding.decontextualize.com/objects-with-methods/)
+  * [Classes w/ Objects](https://creative-coding.decontextualize.com/object-factories/)
   * [Images + p5.js](https://creative-coding.decontextualize.com/media/)
 * Coding Rainbow on Objects:
   * [Object Oriented Programming](https://shiffman.github.io/Learning-p5.js/ch08.html)
