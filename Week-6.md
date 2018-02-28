@@ -19,3 +19,5 @@
 
 ###### Assignments:
 * Next week we are going to go over working with an API. If you are really interested in using data for your projects, instead of looking into the DOM, I suggest you go to [week 7](https://github.com/rebleo/programming4artists/wiki/Week-7) and start going through the resources in advance of next class. 
+
+* Optional Reading: Jer Thorp [Art + The API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Lev Manovich [The Anti-Sublime](http://users.fba.up.pt/~ldcag01015/anti_sublime/index.html), Freeman, Wiggins, Starks + Sandler [A Concise Taxonomy for Describing Data as an Art Material](https://www.mitpressjournals.org/doi/pdf/10.1162/LEON_a_01414)
