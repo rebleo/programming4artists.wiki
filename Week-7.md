@@ -5,9 +5,9 @@
   * [NYTimes](https://developer.nytimes.com/)
   *
 * Coding Rainbow:
- * [Videos 17.1 - 17.11: Working w/ Sound in p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
- * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
- * Example Code:
+  * [Videos 17.1 - 17.11: Working w/ Sound in p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+  * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+  * Example Code:
     * Wordnik: [Get Random Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/03_wordnik_randomwords/), [Word Metadata](https://shiffman.github.io/A2Z-F17/week3-apis-data/04_wordnik_word_info/), [Related Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/05_wordnik_related/#)
     * NYTimes: [Article Search]https://shiffman.github.io/A2Z-F17/week3-apis-data/06_nytimes_articles/), [wordcount](https://shiffman.github.io/A2Z-F17/week3-apis-data/08_nytimes_word_counts/)
     * Wikipedia: [Article Search](https://shiffman.github.io/A2Z-F17/week3-apis-data/07_wikipedia/)
