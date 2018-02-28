@@ -12,6 +12,7 @@
      * Wikipedia: [Article Search](https://shiffman.github.io/A2Z-F17/week3-apis-data/07_wikipedia/)
      * Google Sheets: [Mad Libs](https://shiffman.github.io/A2Z-F17/week3-apis-data/10_google_sheets_madlibs/)
   * Dan Shiffman Extensive Notes: [Includes Language Processing and Videos for the code above](http://shiffman.net/a2z/data-apis/)
+ *[Videos 17.1 -17.11 Working w/ Sound in p5.js]((https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW))
 
 
   * ["antonyms.json](http://alpha.editor.p5js.org/allison.parrish/sketches/S1jMGy1SM)
