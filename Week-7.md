@@ -5,6 +5,7 @@
   * [NYTimes](https://developer.nytimes.com/)
   *
 * Coding Rainbow:
+  * [Videos 17.1 -17.11 Working w/ Sound in p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
   * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
   * Example Code:
      * Wordnik: [Get Random Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/03_wordnik_randomwords/), [Word Metadata](https://shiffman.github.io/A2Z-F17/week3-apis-data/04_wordnik_word_info/), [Related Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/05_wordnik_related/#)
@@ -12,7 +13,7 @@
      * Wikipedia: [Article Search](https://shiffman.github.io/A2Z-F17/week3-apis-data/07_wikipedia/)
      * Google Sheets: [Mad Libs](https://shiffman.github.io/A2Z-F17/week3-apis-data/10_google_sheets_madlibs/)
   * Dan Shiffman Extensive Notes: [Includes Language Processing and Videos for the code above](http://shiffman.net/a2z/data-apis/)
-  * [Videos 17.1 -17.11 Working w/ Sound in p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+
 
 
 
