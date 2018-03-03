@@ -38,7 +38,7 @@
   * [image()](https://p5js.org/reference/#/p5/image)
   * [saveCanvas()](https://p5js.org/reference/#/p5/saveCanvas)
 ###### Assignment:
-* Create an interactive sketch that keeps track of user action over the course of the sketch's execution. The sketch should allow the user to use clicks, keypresses, etc. to add new elements to the scene (and potentially remove them later). Try loading images or use language to expand the meaning of your program beyond abstract graphics. 
+* Create an interactive sketch that keeps track of user action over the course of the sketch's execution. The sketch should allow the user to use clicks, keypresses, etc. to add new elements to the scene (and potentially remove them later). Try loading images or use language to expand the meaning of your program beyond abstract graphics. Post a link to your code below.
 
 * Week 5 + 6 Optional Reading: Jer Thorp [Art + The API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Lev Manovich [The Anti-Sublime](http://users.fba.up.pt/~ldcag01015/anti_sublime/index.html), Freeman, Wiggins, Starks + Sandler [A Concise Taxonomy for Describing Data as an Art Material](https://www.mitpressjournals.org/doi/pdf/10.1162/LEON_a_01414)
 ###### Works:
