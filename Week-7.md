@@ -10,7 +10,7 @@
   * Shiffman's Extensive Notes: [Includes Language Processing and Videos for the code below](http://shiffman.net/a2z/data-apis/)
   * Example Code:
     * Wordnik: [Get Random Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/03_wordnik_randomwords/), [Word Metadata](https://shiffman.github.io/A2Z-F17/week3-apis-data/04_wordnik_word_info/), [Related Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/05_wordnik_related/#)
-    * NYTimes: [Article Search]https://shiffman.github.io/A2Z-F17/week3-apis-data/06_nytimes_articles/), [wordcount](https://shiffman.github.io/A2Z-F17/week3-apis-data/08_nytimes_word_counts/)
+    * NYTimes: [Article Search](https://shiffman.github.io/A2Z-F17/week3-apis-data/06_nytimes_articles/), [wordcount](https://shiffman.github.io/A2Z-F17/week3-apis-data/08_nytimes_word_counts/)
     * Wikipedia: [Article Search](https://shiffman.github.io/A2Z-F17/week3-apis-data/07_wikipedia/)
     * Google Sheets: [Mad Libs](https://shiffman.github.io/A2Z-F17/week3-apis-data/10_google_sheets_madlibs/)
 
