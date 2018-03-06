@@ -13,8 +13,6 @@
 ###### Class Work:
 * rebecca - [my great sketch!](https://alpha.editor.p5js.org/rebeccaleopold/sketches/r1tGa2ABM) - [my inspiration](https://en.wikipedia.org/wiki/Cornell_box)
 * [Burcin](https://github.com/tiredpickles/programming4artists)
-* [Karla]
-* [Despoina]
 * [Sha](https://alpha.editor.p5js.org/Kousa/sketches/HJkD3jdUz) - [Reference](http://payload313.cargocollective.com/1/8/275135/8561542/Paper_Giraffe2.jpg)
 * [Ann, Sketch](http://alpha.editor.p5js.org/rossett/sketches/BJQvQ3yIf) - [The Original](https://github.com/rossett/Programming4Artists-DIAP-S2018/blob/master/Iznik-geometrical-design-02-500x500.jpg)
 * [Brick](https://alpha.editor.p5js.org/bwackv/sketches/SyBNfhJUz)
