@@ -14,6 +14,8 @@
 * [what is DOM ?](https://en.wikipedia.org/wiki/Document_Object_Model)
 * [MDN on Callbacks](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function);
 * [w3schools: for all yr WebDev needs](https://www.w3schools.com/)
+  *[HTML](https://www.w3schools.com/html/default.asp)
+  * [CSS](https://www.w3schools.com/css/default.asp)
   * [JS + HTML DOM](https://www.w3schools.com/jsref/default.asp)
 * [Learn HTML + CSS](http://www.htmlandcssbook.com/) and also [JavaScript and JQuery](https://www.amazon.com/JavaScript-JQuery-Interactive-Front-End-Development/dp/1118531647/ref=sr_1_1?ie=UTF8&qid=1520376944&sr=8-1&keywords=javascript+and+jquery+ducket&dpID=41Z6LTD8QmL&preST=_SX218_BO1,204,203,200_QL40_&dpSrc=srch) - John Duckett
 
