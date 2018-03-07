@@ -46,6 +46,6 @@
 * Burcin
 * Sha
 * Ann
-* Brick 
+* Brick (https://github.com/bwackv/programmingweek5)
 * Gavin 
 * Eleni
