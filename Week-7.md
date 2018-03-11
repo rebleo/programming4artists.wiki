@@ -23,7 +23,7 @@
 * Yr Data + You:
   * [Getting yr fb data](https://www.facebook.com/help/212802592074644)
   * [Getting yr Google data](https://support.google.com/accounts/answer/3024190?hl=en)
-  * [Getting yr Google location data](
+  * [Getting yr Google location data](https://www.lifewire.com/location-history-google-maps-iphone-1683392)
 
 ###### Assignment:
 * Optional Reading: Seymour Papert - Mind-Storms [Chapter 7](http://oldobjectsnewideas.com/_reading/_papertMindStorms7.pdf)
