@@ -6,6 +6,7 @@
   * [Google Maps API](https://developers.google.com/maps/)
   * [Twitter API](https://developer.twitter.com/en/docs)
   * [Weather API](https://openweathermap.org/api)
+  * [NYPL API](http://api.repo.nypl.org/)
 * Coding Rainbow:
    * [Videos 10.1 - 10.10: Working w/ Data + APIs](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
    * Extensive Notes: [Includes Language Processing and Videos for the code below](http://shiffman.net/a2z/data-apis/)
