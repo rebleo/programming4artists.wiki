@@ -4,6 +4,7 @@
   * [Wordnik](http://www.wordnik.com/signup)
   * [NYTimes](https://developer.nytimes.com/)
   * [Google Maps](https://developers.google.com/maps/)
+  * [Twitter API](https://developer.twitter.com/en/docs)
 * Coding Rainbow:
   * [Videos 17.1 - 17.11: Working w/ Sound in p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
   * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
