@@ -6,7 +6,7 @@
   * [Google Maps](https://developers.google.com/maps/)
   * [Twitter API](https://developer.twitter.com/en/docs)
 * Coding Rainbow:
-   * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+   * [Videos 10.1 - 10.10: Working w/ Data + APIs](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
    * Extensive Notes: [Includes Language Processing and Videos for the code below](http://shiffman.net/a2z/data-apis/)
    * [Videos 17.1 - 17.11: Working w/ Sound in p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
   * CR Example Code:
@@ -24,8 +24,8 @@
   * [Getting yr fb data](https://www.facebook.com/help/212802592074644)
   * [Getting yr twitter data](https://help.twitter.com/en/managing-your-account/how-to-download-your-twitter-archive)
   * [Getting yr instagram stories](https://lifehacker.com/how-to-view-and-reshare-your-archived-instagram-stories-1821020501)
-  * [Getting yr Google data](https://support.google.com/accounts/answer/3024190?hl=en)
-  * [Getting yr location data](https://www.lifewire.com/location-history-google-maps-iphone-1683392)
+  * [Getting yr google data](https://support.google.com/accounts/answer/3024190?hl=en)
+  * [Getting yr mobile's location data](https://www.lifewire.com/location-history-google-maps-iphone-1683392)
 
 ###### Assignment:
 * Optional Reading: Seymour Papert - Mind-Storms [Chapter 7](http://oldobjectsnewideas.com/_reading/_papertMindStorms7.pdf)
