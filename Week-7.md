@@ -22,6 +22,8 @@
 * [JSON Formatter](https://jsonformatter.curiousconcept.com/)
 * Yr Data + You:
   * [Getting yr fb data](https://www.facebook.com/help/212802592074644)
+  * [Getting yr twitter data](https://help.twitter.com/en/managing-your-account/how-to-download-your-twitter-archive)
+  * [Getting yr instagram stories](https://lifehacker.com/how-to-view-and-reshare-your-archived-instagram-stories-1821020501)
   * [Getting yr Google data](https://support.google.com/accounts/answer/3024190?hl=en)
   * [Getting yr location data](https://www.lifewire.com/location-history-google-maps-iphone-1683392)
 
