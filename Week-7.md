@@ -3,6 +3,7 @@
   * [Corpora Project - Darius Kazemi](https://github.com/dariusk/corpora)
   * [Wordnik](http://www.wordnik.com/signup)
   * [NYTimes](https://developer.nytimes.com/)
+  * [Google Maps](https://developers.google.com/maps/)
 * Coding Rainbow:
   * [Videos 17.1 - 17.11: Working w/ Sound in p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
   * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
@@ -18,6 +19,10 @@
 
 * [Loading External files w/ p5:](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
 * [JSON Formatter](https://jsonformatter.curiousconcept.com/)
+* Yr Data + You:
+  * [Getting yr fb data](https://www.facebook.com/help/212802592074644)
+  * [Getting yr Google data](https://support.google.com/accounts/answer/3024190?hl=en)
+  * [Getting yr Google location data](
 
 ###### Assignment:
 * Optional Reading: Seymour Papert - Mind-Storms [Chapter 7](http://oldobjectsnewideas.com/_reading/_papertMindStorms7.pdf)
