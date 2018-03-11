@@ -18,7 +18,7 @@
 
 * [Loading External files w/ p5:](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
 * [JSON Formatter](https://jsonformatter.curiousconcept.com/)
-* [xtra Info on APIs](http://shiffman.net/a2z/data-apis/)
+
 ###### Assignment:
 * Optional Reading: Seymour Papert - Mind-Storms [Chapter 7](http://oldobjectsnewideas.com/_reading/_papertMindStorms7.pdf)
 ###### Works:
