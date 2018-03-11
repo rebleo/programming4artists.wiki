@@ -1,9 +1,9 @@
 ###### Resources
 * APIs + All the Data:
   * [Corpora Project - Darius Kazemi](https://github.com/dariusk/corpora)
-  * [Wordnik](http://www.wordnik.com/signup)
-  * [NYTimes](https://developer.nytimes.com/)
-  * [Google Maps](https://developers.google.com/maps/)
+  * [Wordnik API](http://www.wordnik.com/signup)
+  * [NYTimes aPI](https://developer.nytimes.com/)
+  * [Google Maps API](https://developers.google.com/maps/)
   * [Twitter API](https://developer.twitter.com/en/docs)
   * [Weather API](https://openweathermap.org/api)
 * Coding Rainbow:
