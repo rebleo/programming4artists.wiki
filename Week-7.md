@@ -7,13 +7,13 @@
   * [Videos 17.1 - 17.11: Working w/ Sound in p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
   * [Videos 10.1 - 10.10: Working w/ Data](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
   * Extensive Notes: [Includes Language Processing and Videos for the code below](http://shiffman.net/a2z/data-apis/)
-  * Example Code:
+  * CR Example Code:
     * Wordnik: [Get Random Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/03_wordnik_randomwords/), [Word Metadata](https://shiffman.github.io/A2Z-F17/week3-apis-data/04_wordnik_word_info/), [Related Words](https://shiffman.github.io/A2Z-F17/week3-apis-data/05_wordnik_related/#)
     * NYTimes: [Article Search](https://shiffman.github.io/A2Z-F17/week3-apis-data/06_nytimes_articles/), [wordcount](https://shiffman.github.io/A2Z-F17/week3-apis-data/08_nytimes_word_counts/)
     * Wikipedia: [Article Search](https://shiffman.github.io/A2Z-F17/week3-apis-data/07_wikipedia/)
     * Google Sheets: [Mad Libs](https://shiffman.github.io/A2Z-F17/week3-apis-data/10_google_sheets_madlibs/)
-Allison Parris:
-  * ["antonyms.json"](http://alpha.editor.p5js.org/allison.parrish/sketches/S1jMGy1SM)
+
+ * ["antonyms.json"](http://alpha.editor.p5js.org/allison.parrish/sketches/S1jMGy1SM)
 
 * [Loading External files w/ p5:](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
 * [JSON Formatter](https://jsonformatter.curiousconcept.com/)
