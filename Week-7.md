@@ -1,6 +1,7 @@
 ###### Resources
 * APIs + All the Data:
   * [Corpora Project - Darius Kazemi](https://github.com/dariusk/corpora)
+  * [Zooniverse](https://www.zooniverse.org/)
   * [Wordnik API](http://www.wordnik.com/signup)
   * [NYTimes aPI](https://developer.nytimes.com/)
   * [Google Maps API](https://developers.google.com/maps/)
