@@ -17,7 +17,10 @@
     * Wikipedia: [Article Search](https://shiffman.github.io/A2Z-F17/week3-apis-data/07_wikipedia/)
     * Google Sheets: [Mad Libs](https://shiffman.github.io/A2Z-F17/week3-apis-data/10_google_sheets_madlibs/)
 
-* More Example Code:
+Allison Parrish:
+* [CSV Files + p5.js](https://creative-coding.decontextualize.com/csv-files/)
+* Code:
+  * [plotting data](https://alpha.editor.p5js.org/allison.parrish/sketches/ByCVayE6b)
   * ["antonyms.json"](http://alpha.editor.p5js.org/allison.parrish/sketches/S1jMGy1SM)
 
 * [Loading External files w/ p5:](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
