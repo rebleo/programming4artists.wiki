@@ -2,13 +2,7 @@
 * APIs + All the Data:
   * [Open API Repo](https://github.com/toddmotto/public-apis)
   * [Corpora Project - Darius Kazemi](https://github.com/dariusk/corpora)
-  * [Zooniverse](https://www.zooniverse.org/)
-  * [Wordnik API](http://www.wordnik.com/signup)
-  * [NYTimes aPI](https://developer.nytimes.com/)
-  * [Google Maps API](https://developers.google.com/maps/)
-  * [Twitter API](https://developer.twitter.com/en/docs)
-  * [Weather API](https://openweathermap.org/api)
-  * [NYPL API](http://api.repo.nypl.org/)
+  
 * Example Code:
   * [JSON Basics](http://alpha.editor.p5js.org/icm/sketches/ryEKxHIpb)
   * [Simple API](http://alpha.editor.p5js.org/icm/sketches/rJ4jxSL6b)
@@ -43,7 +37,7 @@
   * [Getting yr computer usage](https://www.rescuetime.com/)
 
 ###### Assignment:
-* Make a 
+* Make a sketch using data. You can create the data set yourself or find an existing source. Try loading the information into your sketch either locally or via the web. Interpret this data visually or interactively.
 * Optional Reading: Seymour Papert - Mind-Storms [Chapter 7](http://oldobjectsnewideas.com/_reading/_papertMindStorms7.pdf)
 ###### Works:
 * Burcin
