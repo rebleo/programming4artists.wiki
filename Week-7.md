@@ -20,6 +20,8 @@
 Allison Parrish:
 * [CSV Files + p5.js](https://creative-coding.decontextualize.com/csv-files/)
 * Code:
+  * [JSON Basics](http://alpha.editor.p5js.org/icm/sketches/ryEKxHIpb)
+  * [Simple API](http://alpha.editor.p5js.org/icm/sketches/rJ4jxSL6b)
   * [plotting data](https://alpha.editor.p5js.org/allison.parrish/sketches/ByCVayE6b)
   * ["antonyms.json"](http://alpha.editor.p5js.org/allison.parrish/sketches/S1jMGy1SM)
 * [Loading External files w/ p5:](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
@@ -35,6 +37,7 @@ Allison Parrish:
   * [Getting yr computer usage](https://www.rescuetime.com/)
 
 ###### Assignment:
+* Make a 
 * Optional Reading: Seymour Papert - Mind-Storms [Chapter 7](http://oldobjectsnewideas.com/_reading/_papertMindStorms7.pdf)
 ###### Works:
 * Burcin
