@@ -1,6 +1,7 @@
 ###### Resources
 * APIs + All the Data:
   * [List of APIs](https://en.wikipedia.org/wiki/List_of_open_APIs)
+  * [Public API Repo](https://github.com/toddmotto/public-apis)
   * [Corpora Project - Darius Kazemi](https://github.com/dariusk/corpora)
   * [Zooniverse](https://www.zooniverse.org/)
   * [Wordnik API](http://www.wordnik.com/signup)
@@ -24,6 +25,11 @@ Allison Parrish:
   * [JSON Basics](http://alpha.editor.p5js.org/icm/sketches/ryEKxHIpb)
   * [Simple API](http://alpha.editor.p5js.org/icm/sketches/rJ4jxSL6b)
   * [plotting data](https://alpha.editor.p5js.org/allison.parrish/sketches/ByCVayE6b)
+  * [Weather data](http://alpha.editor.p5js.org/icm/sketches/SymlbHIaW)
+  * [Giphy API](http://alpha.editor.p5js.org/icm/sketches/BJZXWSLp-)
+  * [Wordnik API](http://alpha.editor.p5js.org/icm/sketches/B18EWHLpZ)
+  * [NY Times API](https://alpha.editor.p5js.org/icm/sketches/SyWfOmBTZ)
+  * [Wikipedia API](http://alpha.editor.p5js.org/icm/sketches/SJcgmBLTb)
   * ["antonyms.json"](http://alpha.editor.p5js.org/allison.parrish/sketches/S1jMGy1SM)
 * [Loading External files w/ p5:](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
 * [JSON Formatter](https://jsonformatter.curiousconcept.com/)
