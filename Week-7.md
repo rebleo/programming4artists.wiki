@@ -1,5 +1,6 @@
 ###### Resources
 * APIs + All the Data:
+  * [List of APIs](https://en.wikipedia.org/wiki/List_of_open_APIs)
   * [Corpora Project - Darius Kazemi](https://github.com/dariusk/corpora)
   * [Zooniverse](https://www.zooniverse.org/)
   * [Wordnik API](http://www.wordnik.com/signup)
