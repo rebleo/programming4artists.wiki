@@ -4,6 +4,7 @@
   * [Corpora Project - Darius Kazemi](https://github.com/dariusk/corpora)
   
 * Example Code:
+by Shiffman + Allison (mostly, i think...)
   * [JSON Basics](http://alpha.editor.p5js.org/icm/sketches/ryEKxHIpb)
   * [Simple API](http://alpha.editor.p5js.org/icm/sketches/rJ4jxSL6b)
   * [plotting data](https://alpha.editor.p5js.org/allison.parrish/sketches/ByCVayE6b)
