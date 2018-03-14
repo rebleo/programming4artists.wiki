@@ -32,6 +32,6 @@
 * Burcin
 * Sha
 * Ann
-* Brick 
+* Brick (https://github.com/bwackv/programmingweek6)
 * Gavin (https://alpha.editor.p5js.org/geipanda/sketches/BkAiVl6uz)
 * Eleni
