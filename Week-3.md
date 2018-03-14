@@ -42,4 +42,4 @@
 * Ann (https://github.com/rossett/Programming4Artists-DIAP-S2018/blob/master/Week03_Code)
 * Brick (https://github.com/bwackv/newmanInteractive)
 * Gavin (https://github.com/geipanda/interactiveMalevich)
-* Eleni [http://alpha.editor.p5js.org/full/B1_igVLtf]
+* Eleni (http://alpha.editor.p5js.org/full/B1_igVLtf)
