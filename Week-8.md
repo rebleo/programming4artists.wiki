@@ -15,7 +15,8 @@ Much of this code will only work on a mobile device.
     * [Geolocation](http://alpha.editor.p5js.org/projects/HkQ8kMdee)
   * [Hammer.js](http://hammerjs.github.io/)
     * [Swipe]
-* Allison Parrish Works:
+* Allison Parrish Notes + Code:
+  * [Getting your sketch working on mobile](https://creative-coding.decontextualize.com/mobile/) ignore the p5 ide stuff
   * [touch callbacks](http://alpha.editor.p5js.org/projects/BJ2E1fdll)
   * [multi-touch](http://alpha.editor.p5js.org/projects/SkHh1zOlx)
   * [device rotation](http://alpha.editor.p5js.org/projects/Bk_HlMdgl)
