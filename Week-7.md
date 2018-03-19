@@ -45,3 +45,4 @@ by Dan Shiffman + Allison Parrish (mostly, i think...)
 * Brick 
 * Gavin 
 * Eleni
+* [rebecca](https://github.com/rebleo/programming4artists/tree/master/week7)
