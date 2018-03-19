@@ -42,7 +42,7 @@ by Dan Shiffman + Allison Parrish (mostly, i think...)
 * Burcin
 * Sha
 * Ann
-* Brick 
+* Brick (https://github.com/bwackv/programmingweek7)
 * Gavin 
 * Eleni
 * rebecca - [week 7 code](https://github.com/rebleo/programming4artists/tree/master/week7)
