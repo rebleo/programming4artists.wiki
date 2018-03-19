@@ -16,3 +16,12 @@
     * [Swipe]
 ###### Assignment:
 * Optional Reading: Alan Turing - [Computing Machinery and Intelligence](http://oldobjectsnewideas.com/_reading/_turingComputing.pdf)
+
+###### Works:
+* Burcin
+* Sha
+* Ann
+* Brick 
+* Gavin 
+* Eleni
+* rebecca - [week 7 code](https://github.com/rebleo/programming4artists/tree/master/week7)
