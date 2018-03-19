@@ -1,5 +1,6 @@
 ###### Resources:
-* Code:
+Much of this code will only work on a mobile device.
+* CR Code:
   * Touch Interaction - 
     * [Single Touch](http://alpha.editor.p5js.org/projects/H1a1YWOgl)
     * [Multi Touch](http://alpha.editor.p5js.org/projects/HkDY43yxl)
@@ -14,6 +15,10 @@
     * [Geolocation](http://alpha.editor.p5js.org/projects/HkQ8kMdee)
   * [Hammer.js](http://hammerjs.github.io/)
     * [Swipe]
+* Allison Parrish Works:
+  * [touch callbacks](http://alpha.editor.p5js.org/projects/BJ2E1fdll)
+  * [multi-touch](http://alpha.editor.p5js.org/projects/SkHh1zOlx)
+  * [device rotation](http://alpha.editor.p5js.org/projects/Bk_HlMdgl)
 ###### Assignment:
 * Optional Reading: Alan Turing - [Computing Machinery and Intelligence](http://oldobjectsnewideas.com/_reading/_turingComputing.pdf)
 
