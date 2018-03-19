@@ -13,7 +13,7 @@ Much of this code will only work on a mobile device.
     * [Rotation (Gravity)](http://alpha.editor.p5js.org/projects/Hylv2b_xl)
     * [Acceleration (3D)](http://alpha.editor.p5js.org/projects/BJxoCbdxx)
     * [Geolocation](http://alpha.editor.p5js.org/projects/HkQ8kMdee)
-  * [Hammer.js](http://hammerjs.github.io/)
+  * [Hammer.js](http://hammerjs.github.io/) - library for touch interaction
     * [Swipe](http://alpha.editor.p5js.org/projects/HyEDRsPel)
     * [Swipe 2](http://alpha.editor.p5js.org/projects/rkOj4bueg)
     * [pinch + rotate](http://alpha.editor.p5js.org/projects/SJpBDW_gg)
