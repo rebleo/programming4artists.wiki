@@ -23,6 +23,7 @@ Much of this code will only work on a mobile device.
   * [multi-touch](http://alpha.editor.p5js.org/projects/SkHh1zOlx)
   * [device rotation](http://alpha.editor.p5js.org/projects/Bk_HlMdgl)
 ###### Assignment:
+* Using some of the above sample code - create an interactive sketch that is a mobile-specific artwork. Think of how you can transform a viewer's personal interaction with their device and consider mobile as an artistic medium. Think of importing images or text to further your concept. We will have time to work on this in class. 
 * Optional Reading: Alan Turing - [Computing Machinery and Intelligence](http://oldobjectsnewideas.com/_reading/_turingComputing.pdf)
 
 ###### Works:
