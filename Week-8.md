@@ -14,7 +14,9 @@ Much of this code will only work on a mobile device.
     * [Acceleration (3D)](http://alpha.editor.p5js.org/projects/BJxoCbdxx)
     * [Geolocation](http://alpha.editor.p5js.org/projects/HkQ8kMdee)
   * [Hammer.js](http://hammerjs.github.io/)
-    * [Swipe]
+    * [Swipe](http://alpha.editor.p5js.org/projects/HyEDRsPel)
+    * [Swipe 2](http://alpha.editor.p5js.org/projects/rkOj4bueg)
+    * [pinch + rotate](http://alpha.editor.p5js.org/projects/SJpBDW_gg)
 * Allison Parrish Notes + Code:
   * [Getting your sketch working on mobile](https://creative-coding.decontextualize.com/mobile/) ignore the p5 ide stuff
   * [touch callbacks](http://alpha.editor.p5js.org/projects/BJ2E1fdll)
