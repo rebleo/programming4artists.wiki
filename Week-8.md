@@ -34,4 +34,3 @@ Much of this code will only work on a mobile device.
 * Brick 
 * Gavin 
 * Eleni
-* rebecca - [week 7 code](https://github.com/rebleo/programming4artists/tree/master/week7)
