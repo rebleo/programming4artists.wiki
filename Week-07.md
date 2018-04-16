@@ -45,4 +45,4 @@ by Dan Shiffman + Allison Parrish (mostly, i think...)
 * Brick (https://github.com/bwackv/programmingweek7)
 * Gavin 
 * Eleni
-* rebecca - [week 7 code](https://github.com/rebleo/programming4artists/tree/master/week7)
+* rebecca - [week 7 code](https://github.com/rebleo/programming4artists/tree/master/week7) + [week7 notes](http://oldobjectsnewideas.com/p4a/week7.pdf)
