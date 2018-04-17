@@ -3,7 +3,7 @@ Please post a link to your presentations below.
 * Burcin
 * Sha
 * Ann
-* Brick 
+* Brick (http://shoemakerstudio.com/programming-final)
 * Gavin 
 * Eleni
 
