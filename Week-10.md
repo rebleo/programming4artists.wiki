@@ -10,13 +10,14 @@
 * 360 Stuff
   * [Microsoft Kinect](https://developer.microsoft.com/en-us/windows/kinect)
   * [p5.js - Kinectron](https://github.com/kinectron/kinectron)
-  * [Lisa Jamhoury CR Kinectron Tutorial](https://www.youtube.com/watch?v=BV6xK3EOznI) 
+  * [Lisa Jamhoury Kinectron CR Tutorial](https://www.youtube.com/watch?v=BV6xK3EOznI) 
   * [Google Cardbord](https://vr.google.com/cardboard/)
   * [three.js](https://threejs.org/)
   * [three.js example code](https://threejs.org/examples/)
   * [three.js git hub](https://github.com/mrdoob/three.js/)
   * [three.js kinect example](https://threejs.org/examples/#webgl_kinect)
   * [three.js Sterescopic Example](https://threejs.org/examples/webgl_effects_stereo.html)
+  * [p5.js Getting started w/ WebGL](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5)
 
 ###### Assignment:
 Post progress images, code or questions regarding your project
