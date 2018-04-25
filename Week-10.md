@@ -1,5 +1,5 @@
 ###### Resources:
-Coding Rainbow - [createCapture() + Pixel Tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+Coding Rainbow 11.1 - 11.8: [createCapture() + Pixel Tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
 p5.js Example Code 
 * [pixels](https://p5js.org/reference/#/p5.Image/pixels)
 * [pixels - brightness](https://p5js.org/examples/color-brightness.html)
