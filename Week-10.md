@@ -7,7 +7,12 @@
   * [pixels alpha](https://p5js.org/examples/image-transparency.html)
   * [pixels alpha mask](https://p5js.org/examples/image-alpha-mask.html)
   * [video pixels](https://p5js.org/examples/dom-video-pixels.html)
-
+* 360 Stuff
+  * [p5.js - Kinectron](https://github.com/kinectron/kinectron)
+  * [Lisa Jamhoury CR Kinectron Tutorial](https://www.youtube.com/watch?v=BV6xK3EOznI) 
+  * [three.js](https://threejs.org/)
+  * [three.js git hub](https://github.com/mrdoob/three.js/)
+  *
 ###### Assignment:
 Post progress images, code or questions regarding your project
 * Burcin
