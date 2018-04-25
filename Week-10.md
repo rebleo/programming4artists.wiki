@@ -18,7 +18,7 @@
   * [three.js kinect example](https://threejs.org/examples/#webgl_kinect)
   * [three.js Sterescopic Example](https://threejs.org/examples/webgl_effects_stereo.html)
   * [p5.js Getting started w/ WebGL](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5)
-
+  * [p5.js 3D Primitives](https://p5js.org/examples/3d-geometries.html)
 ###### Assignment:
 Post progress images, code or questions regarding your project
 * Burcin
