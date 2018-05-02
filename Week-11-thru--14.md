@@ -6,7 +6,7 @@ Post progress images, code or questions regarding your final project. Post as of
 * Ann
 * Brick 
 * Gavin 
-* [Eleni] (http://alpha.editor.p5js.org/LenNeni/sketches/SyfPSLDpM)
+* (Eleni) [http://alpha.editor.p5js.org/LenNeni/sketches/SyfPSLDpM]
 
 ##### Week 12
 
