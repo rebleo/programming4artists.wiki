@@ -9,8 +9,8 @@ Post progress images, code or questions regarding your final project. Post as of
 * Eleni (http://alpha.editor.p5js.org/LenNeni/sketches/SyfPSLDpM)
 
 ##### Week 12
-*Eleni (https://alpha.editor.p5js.org/LenNeni/sketches/B1UXf5eRz)
-(https://alpha.editor.p5js.org/LenNeni/sketches/HyhgoVD6M)
-* [Rebecca 4 Eleni](http://alpha.editor.p5js.org/rebeccaleopold/sketches/S1EfXhx0z)
-* [Eleni 4 Rebecca](http://alpha.editor.p5js.org/LenNeni/sketches/S1hs9nxCz)
+* Eleni [one](https://alpha.editor.p5js.org/LenNeni/sketches/B1UXf5eRz + [two](https://alpha.editor.p5js.org/LenNeni/sketches/HyhgoVD6M)
+* [1 -Rebecca 4 Eleni](http://alpha.editor.p5js.org/rebeccaleopold/sketches/S1EfXhx0z)
+* [2 -Eleni 4 Rebecca](http://alpha.editor.p5js.org/LenNeni/sketches/S1hs9nxCz)
+* [3 -Rebecca 4 Eleni](http://alpha.editor.p5js.org/rebeccaleopold/sketches/rysHmRgCG)
 ##### Week 13
