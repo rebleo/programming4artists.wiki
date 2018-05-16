@@ -14,5 +14,5 @@ Post progress images, code or questions regarding your final project. Post as of
 * [2 -Eleni 4 Rebecca](http://alpha.editor.p5js.org/LenNeni/sketches/S1hs9nxCz)
 * [3 -Rebecca 4 Eleni](http://alpha.editor.p5js.org/rebeccaleopold/sketches/rysHmRgCG)
 ##### Week 13
-* Eleni [1- Trying to translate](http://morishuz.com/p5/moire/moire.pde)
+* [Eleni 1- Trying to translate](http://morishuz.com/p5/moire/moire.pde)
 * [Eleni 2- Trying to format this](http://alpha.editor.p5js.org/LenNeni/sketches/H1qk3RFRM)
