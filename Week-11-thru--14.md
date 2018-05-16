@@ -17,3 +17,4 @@ Post progress images, code or questions regarding your final project. Post as of
 * [Eleni 1- Trying to translate](http://morishuz.com/p5/moire/moire.pde)
 * [Eleni 2- Trying to format this](http://alpha.editor.p5js.org/LenNeni/sketches/H1qk3RFRM)
 * [Loading Image from Web w/ p5.js Web Editor](http://alpha.editor.p5js.org/shiffman/sketches/B1SmhBLJx) 
+* [Rebecca 2 Eleni - Moire + Image](http://alpha.editor.p5js.org/rebeccaleopold/sketches/rysHmRgCG)
