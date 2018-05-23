@@ -24,4 +24,4 @@ Post progress images, code or questions regarding your final project. Post as of
  [For Rebecca 2.] (http://alpha.editor.p5js.org/LenNeni/sketches/BkbGX79AG)
 * Rebecca [4 Eleni](http://alpha.editor.p5js.org/rebeccaleopold/sketches/B1l1OaZ1Q)
 * Rebecca [4 Eleni Again](http://alpha.editor.p5js.org/rebeccaleopold/sketches/BkwOFXXJ7)
-* Eleni [4 Rebecca](http://alpha.editor.p5js.org/LenNeni/sketches/rJpEmUQJX)
+* Eleni [4 Rebecca](http://alpha.editor.p5js.org/LenNeni/sketches/rJpEmUQJX) - this is the interactive slider version w/ 1 static field + interactive images (need works)
