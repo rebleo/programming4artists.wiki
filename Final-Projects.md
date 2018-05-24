@@ -1,7 +1,7 @@
 
 * Burcin
 * Sha
-* Brick [http://www.shoemakerstudio.com/blog/]
+* Brick (http://www.shoemakerstudio.com/blog/)
 * Gavin 
 * Eleni
 
